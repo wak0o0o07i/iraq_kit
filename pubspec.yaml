@@ -1,0 +1,5 @@
+name: iraq_kit
+description: Iraqi mobile number validation, dinar formatting and governorate list for Dart and Flutter.
+version: 0.1.0
+environment:
+  sdk: ^3.0.0
