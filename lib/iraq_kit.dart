@@ -3,12 +3,12 @@ library;
 
 /// Converts Arabic-Indic and Persian digits to ASCII digits.
 String toWesternDigits(String input) => String.fromCharCodes(
-  input.runes.map((c) {
-    if (c >= 0x0660 && c <= 0x0669) return c - 0x0660 + 0x30;
-    if (c >= 0x06F0 && c <= 0x06F9) return c - 0x06F0 + 0x30;
-    return c;
-  }),
-);
+      input.runes.map((c) {
+        if (c >= 0x0660 && c <= 0x0669) return c - 0x0660 + 0x30;
+        if (c >= 0x06F0 && c <= 0x06F9) return c - 0x06F0 + 0x30;
+        return c;
+      }),
+    );
 
 /// Operator guessed from the prefix. A ported number may differ.
 enum IraqiOperator { asiacell, zain, korek, unknown }
